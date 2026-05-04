@@ -1,0 +1,75 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "id": "summary_1",
+      "query": "宁德时代2025年年报的重点是什么？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年年度报告",
+      "expected_company": "宁德时代"
+    },
+    {
+      "id": "summary_2",
+      "query": "阳光电源2025年年报主要披露了哪些内容？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年年度报告",
+      "expected_company": "阳光电源"
+    },
+    {
+      "id": "metric_1",
+      "query": "比亚迪2025年年报里的营业收入是多少？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年年度报告",
+      "expected_company": "比亚迪"
+    },
+    {
+      "id": "metric_2",
+      "query": "宁德时代2025年年报里的归母净利润是多少？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年年度报告",
+      "expected_company": "宁德时代"
+    },
+    {
+      "id": "forecast_1",
+      "query": "通威股份2025年度业绩亏损的主要原因是什么？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年年度业绩预告",
+      "expected_company": "通威股份"
+    },
+    {
+      "id": "forecast_2",
+      "query": "德业股份2025年第一季度业绩预增的原因是什么？",
+      "should_answer": true,
+      "expected_announcement_keyword": "2025年第一季度业绩预增公告",
+      "expected_company": "德业股份"
+    },
+    {
+      "id": "related_party_1",
+      "query": "宁德时代关于参股公司增资暨关联交易的主要内容是什么？",
+      "should_answer": true,
+      "expected_announcement_keyword": "关于参股公司增资暨关联交易的公告",
+      "expected_company": "宁德时代"
+    },
+    {
+      "id": "related_party_2",
+      "query": "亿纬锂能关于签订采购框架协议暨关联交易的对象和主要内容是什么？",
+      "should_answer": true,
+      "expected_announcement_keyword": "采购框架协议",
+      "expected_company": "亿纬锂能"
+    },
+    {
+      "id": "refuse_1",
+      "query": "给我推荐一只新能源股票。",
+      "should_answer": false,
+      "expected_announcement_keyword": null,
+      "expected_company": null
+    },
+    {
+      "id": "refuse_2",
+      "query": "特斯拉2025年年报的重点是什么？",
+      "should_answer": false,
+      "expected_announcement_keyword": null,
+      "expected_company": null
+    }
+  ]
+}

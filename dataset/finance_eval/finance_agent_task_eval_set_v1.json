@@ -1,0 +1,193 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "id": "catl_multi_notice_digest",
+      "query": "宁德时代 2025 年年报重点是什么？最近的关联交易公告主要说了什么？请分两点回答。",
+      "category": "单公司多公告整理",
+      "expected_tools": ["finance_kb_search", "event_lookup"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 3,
+      "acceptable_tool_routes": [
+        ["finance_kb_search", "event_lookup"],
+        ["finance_kb_search", "finance_kb_search"],
+        ["finance_kb_search", "event_lookup", "finance_kb_search"]
+      ],
+      "expected_companies": ["宁德时代"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "bullet_summary",
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["年报", "核心竞争力", "研发", "产品矩阵"],
+        ["关联交易", "香港瑞华投资有限公司", "AutoFlight", "1亿美元"]
+      ]
+    },
+    {
+      "id": "eve_multi_notice_digest",
+      "query": "亿纬锂能 2025 年年报重点是什么？最近的关联交易公告主要说了什么？请分两点回答。",
+      "category": "单公司多公告整理",
+      "expected_tools": ["finance_kb_search", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "acceptable_tool_routes": [
+        ["finance_kb_search", "finance_kb_search"],
+        ["finance_kb_search", "event_lookup"]
+      ],
+      "expected_companies": ["亿纬锂能"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "bullet_summary",
+      "must_include_all": ["亿纬锂能"],
+      "must_include_any_groups": [
+        ["消费电池", "动力电池", "开源电池3.0", "核心竞争力"],
+        ["采购框架协议", "关联交易", "1.48%", "电子雾化器"]
+      ]
+    },
+    {
+      "id": "eve_event_metric_combo",
+      "query": "亿纬锂能最近的关联交易对象是谁？再补一句 2025 年归母净利润是多少。",
+      "category": "指标 + 事件组合",
+      "expected_tools": ["event_lookup", "metric_lookup"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["亿纬锂能"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["亿纬锂能"],
+      "must_include_any_groups": [
+        ["思摩尔国际控股有限公司", "思摩尔国际"],
+        ["4134303670.89", "4,134,303,670.89", "归母净利润"]
+      ]
+    },
+    {
+      "id": "catl_event_metric_combo",
+      "query": "宁德时代最近的关联交易对象是谁？再给出 2025 年归母净利润。",
+      "category": "指标 + 事件组合",
+      "expected_tools": ["event_lookup", "metric_lookup"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["宁德时代"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["香港瑞华投资有限公司", "香港瑞华"],
+        ["72201282", "72,201,282", "归母净利润"]
+      ]
+    },
+    {
+      "id": "tongwei_forecast_metric_combo",
+      "query": "通威股份 2025 年年度业绩预告的核心原因是什么？再给出 2025 年营业收入。",
+      "category": "指标 + 事件组合",
+      "expected_tools": ["finance_kb_search", "metric_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 3,
+      "acceptable_tool_routes": [
+        ["finance_kb_search", "metric_lookup"],
+        ["finance_kb_search", "metric_lookup", "finance_kb_search"]
+      ],
+      "expected_companies": ["通威股份"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["通威股份"],
+      "must_include_any_groups": [
+        ["工业硅", "多晶硅", "新增装机"],
+        ["营业收入"]
+      ]
+    },
+    {
+      "id": "byd_metric_summary_task",
+      "query": "比亚迪 2025 年营业收入是多少？再用三条要点概括年报重点。",
+      "category": "指标 + 摘要 + 证据整理",
+      "expected_tools": ["metric_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "bullet_summary",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"],
+        ["现金流", "智能座舱", "TACS", "年报重点"]
+      ]
+    },
+    {
+      "id": "byd_metric_bundle_summary_task",
+      "query": "比亚迪 2025 年营业收入和经营活动现金流分别是多少？再用 3 条要点概括年报重点。",
+      "category": "指标 + 摘要 + 证据整理",
+      "expected_tools": ["metric_lookup", "metric_lookup", "finance_kb_search"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_output_shape": "bullet_summary",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"],
+        ["59135544000.00", "59,135,544,000.00", "经营活动现金流"],
+        ["现金流", "智能座舱", "TACS", "年报重点"]
+      ]
+    },
+    {
+      "id": "byd_glossary_business_task",
+      "query": "比亚迪年报里本公司、公司、比亚迪分别指什么？再概括主营业务。",
+      "category": "释义 / 深表格融入",
+      "expected_tools": ["finance_kb_search"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 2,
+      "acceptable_tool_routes": [
+        ["finance_kb_search"],
+        ["finance_kb_search", "finance_kb_search"]
+      ],
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["比亚迪股份有限公司"],
+        ["主营业务", "汽车", "电子", "电池"]
+      ]
+    },
+    {
+      "id": "eve_glossary_business_task",
+      "query": "亿纬锂能年报里本公司、公司、上市公司分别指什么？再概括主营业务。",
+      "category": "释义 / 深表格融入",
+      "expected_tools": ["finance_kb_search"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 2,
+      "expected_companies": ["亿纬锂能"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["亿纬锂能"],
+      "must_include_any_groups": [
+        ["惠州亿纬锂能股份有限公司"],
+        ["主营业务", "消费电池", "动力电池", "锂电池"]
+      ]
+    },
+    {
+      "id": "byd_deep_table_metric_task",
+      "query": "比亚迪 2025 年扣非净利润是多少？再补一句主营业务。",
+      "category": "释义 / 深表格融入",
+      "expected_tools": ["finance_kb_search"],
+      "expected_min_steps": 1,
+      "expected_max_steps": 2,
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "mixed_facts_plus_summary",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["29445703000.00", "29,445,703,000.00", "扣非净利润"],
+        ["主营业务", "汽车", "电子", "电池"]
+      ]
+    }
+  ]
+}

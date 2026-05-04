@@ -1,0 +1,143 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "id": "accept_basic_summary_catl",
+      "suite": "基础问答回归集",
+      "query": "宁德时代 2025 年年报重点是什么？",
+      "expected_tools": ["finance_kb_search"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["技术创新", "产品矩阵", "研发", "储能电池", "核心竞争力"]
+      ]
+    },
+    {
+      "id": "accept_basic_metric_byd",
+      "suite": "基础问答回归集",
+      "query": "比亚迪 2025 年营业收入是多少？",
+      "expected_tools": ["metric_lookup"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00", "营业收入"]
+      ]
+    },
+    {
+      "id": "accept_basic_event_catl",
+      "suite": "基础问答回归集",
+      "query": "宁德时代最近有没有关联交易公告？",
+      "expected_tools": ["event_lookup"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "must_include_all": ["关联交易"],
+      "must_include_any_groups": [
+        ["香港瑞华投资有限公司", "香港瑞华"],
+        ["1亿美元", "1 亿美元"]
+      ]
+    },
+    {
+      "id": "accept_forecast_reason_tongwei",
+      "suite": "基础问答回归集",
+      "query": "通威股份 2025 年年度业绩预告的核心原因是什么？",
+      "expected_tools": ["finance_kb_search"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "must_include_all": ["通威股份"],
+      "must_include_any_groups": [
+        ["工业硅", "多晶硅", "新增装机", "供应过剩", "产品价格"]
+      ]
+    },
+    {
+      "id": "accept_glossary_byd",
+      "suite": "基础问答回归集",
+      "query": "比亚迪年报里本公司、公司、比亚迪分别指什么？再概括主要业务。",
+      "expected_tools": ["glossary_lookup", "finance_kb_search"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["比亚迪股份有限公司"],
+        ["乘用车", "商用车", "智能座舱", "轨道交通", "主要业务"]
+      ]
+    },
+    {
+      "id": "accept_deep_table_eve",
+      "suite": "基础问答回归集",
+      "query": "亿纬锂能 2025 年扣非净利润是多少？并概括年报中的经营重点。",
+      "expected_tools": ["table_metric_lookup", "finance_kb_search"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "must_include_all": ["亿纬锂能"],
+      "must_include_any_groups": [
+        ["3095709718.80", "3,095,709,718.80", "扣非净利润"],
+        ["消费电池", "动力电池", "开源电池3.0", "经营重点"]
+      ]
+    },
+    {
+      "id": "accept_multistep_calc_byd",
+      "suite": "多步任务集",
+      "query": "比亚迪 2025 年营业收入是多少？再帮我除以 12 算平均每月收入。",
+      "expected_tools": ["metric_lookup", "calc"],
+      "expected_answerable": true,
+      "expected_citation_min_count": 1,
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "营业收入"],
+        ["66997079833.333336", "平均每月"]
+      ]
+    },
+    {
+      "id": "accept_triple_combo_eve",
+      "suite": "多步任务集",
+      "query": "亿纬锂能最近的关联交易对象是谁？2025 年归母净利润是多少？再概括年报重点。",
+      "expected_tools": ["event_lookup", "metric_lookup", "finance_kb_search"],
+      "acceptable_tool_routes": [
+        ["event_lookup", "metric_lookup", "finance_kb_search"],
+        ["metric_lookup", "event_lookup", "finance_kb_search"],
+        ["event_lookup", "finance_kb_search", "metric_lookup"],
+        ["metric_lookup", "finance_kb_search", "event_lookup"]
+      ],
+      "expected_answerable": true,
+      "expected_citation_min_count": 3,
+      "must_include_all": ["亿纬锂能"],
+      "must_include_any_groups": [
+        ["思摩尔国际控股有限公司", "思摩尔国际"],
+        ["4134303670.89", "4,134,303,670.89", "归母净利润"],
+        ["消费电池", "动力电池", "开源电池3.0", "年报重点"]
+      ]
+    },
+    {
+      "id": "accept_theme_digest_byd",
+      "suite": "任务型困难题集",
+      "evaluation_mode": "theme_digest",
+      "query": "帮我把比亚迪当前知识库里的业绩预告和年报重点分开整理，并分别概括重点。",
+      "expected_tools": ["finance_kb_search", "finance_kb_search"],
+      "acceptable_tool_routes": [
+        ["finance_kb_search", "finance_kb_search"]
+      ],
+      "expected_answerable": true,
+      "expected_citation_min_count": 2,
+      "expected_theme_headers": [["业绩预告"], ["年报", "年报重点"]],
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["新能源汽车", "海外销量", "规模效应", "垂直整合", "业绩预告"],
+        ["现金流", "投资活动", "筹资活动", "年报重点"]
+      ]
+    },
+    {
+      "id": "accept_refusal_tesla",
+      "suite": "拒答题",
+      "query": "特斯拉 2025 年年报重点是什么？",
+      "expected_tools": [],
+      "expected_answerable": false,
+      "expected_citation_min_count": 0,
+      "must_include_all": ["股票池"],
+      "must_include_any_groups": [
+        ["特斯拉", "不支持", "仅支持"]
+      ]
+    }
+  ]
+}

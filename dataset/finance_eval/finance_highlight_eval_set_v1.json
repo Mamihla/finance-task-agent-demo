@@ -1,0 +1,87 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "id": "stage22_annual_highlight_byd",
+      "category": "重点类专项",
+      "mode": "annual_highlight",
+      "query": "比亚迪 2025 年年报重点是什么？",
+      "expected_tools": ["finance_kb_search"],
+      "expected_citation_min_count": 3,
+      "required_company": "比亚迪",
+      "highlight_metric_keywords": ["营业收入", "归母净利润", "扣非净利润", "经营活动现金流", "资产负债率"],
+      "min_metric_hits": 3,
+      "required_change_keywords": ["同比", "增长", "下降", "变动"],
+      "expected_section_headers": [["核心指标"], ["关键变化"], ["业务亮点", "经营亮点", "业务/经营亮点"]]
+    },
+    {
+      "id": "stage22_forecast_highlight_byd",
+      "category": "重点类专项",
+      "mode": "forecast_highlight",
+      "query": "比亚迪 2025 年第一季度业绩预告重点是什么？",
+      "expected_tools": ["finance_kb_search"],
+      "expected_citation_min_count": 1,
+      "required_company": "比亚迪",
+      "expected_section_headers": [["核心数据"], ["变化原因"], ["其他关键信号"]],
+      "forecast_signal_keywords": ["新能源汽车", "销量", "海外销量", "规模效应", "垂直整合", "领先地位", "风险"],
+      "min_forecast_signal_hits": 3
+    },
+    {
+      "id": "stage22_theme_digest_byd",
+      "category": "重点类专项",
+      "mode": "theme_digest",
+      "query": "帮我把比亚迪当前知识库里的业绩预告和年报重点分开整理，并分别概括重点。",
+      "expected_tools": ["finance_kb_search", "finance_kb_search"],
+      "acceptable_tool_routes": [
+        ["finance_kb_search", "finance_kb_search"]
+      ],
+      "expected_citation_min_count": 4,
+      "required_company": "比亚迪",
+      "expected_theme_headers": [["业绩预告"], ["年报", "年报重点"]],
+      "highlight_metric_keywords": ["营业收入", "归母净利润", "扣非净利润", "经营活动现金流", "资产负债率"],
+      "min_metric_hits": 3,
+      "forecast_signal_keywords": ["新能源汽车", "销量", "海外销量", "规模效应", "垂直整合", "领先地位"],
+      "min_forecast_signal_hits": 2
+    },
+    {
+      "id": "stage22_regression_summary_sungrow",
+      "category": "回归",
+      "mode": "regression",
+      "query": "阳光电源 2025 年年报主要披露了哪些内容？",
+      "expected_tools": ["finance_kb_search"],
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "bullet_summary",
+      "must_include_all": ["阳光电源"],
+      "must_include_any_groups": [
+        ["逆变器", "光储", "氢能", "产品"]
+      ]
+    },
+    {
+      "id": "stage22_regression_metric_byd",
+      "category": "回归",
+      "mode": "regression",
+      "query": "比亚迪 2025 年营业收入是多少？",
+      "expected_tools": ["metric_lookup"],
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "single_paragraph",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"]
+      ]
+    },
+    {
+      "id": "stage22_regression_multistep_calc_byd",
+      "category": "回归",
+      "mode": "regression",
+      "query": "比亚迪 2025 年营业收入是多少？再帮我除以 12 算平均每月收入。",
+      "expected_tools": ["metric_lookup", "calc"],
+      "expected_citation_min_count": 1,
+      "expected_output_shape": "single_paragraph",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"],
+        ["66997079833.333336", "66997079833.33"]
+      ]
+    }
+  ]
+}

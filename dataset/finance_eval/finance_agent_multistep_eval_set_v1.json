@@ -1,0 +1,103 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "id": "byd_metric_summary",
+      "query": "比亚迪 2025 年营业收入是多少？再概括年报重点。",
+      "category": "metric_plus_summary",
+      "expected_tools": ["metric_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"],
+        ["年报", "重点", "业务", "增长", "核心"]
+      ]
+    },
+    {
+      "id": "catl_metric_summary",
+      "query": "宁德时代 2025 年营业收入是多少？再概括年报重点。",
+      "category": "metric_plus_summary",
+      "expected_tools": ["metric_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["宁德时代"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["423701834", "423,701,834"],
+        ["年报", "重点", "核心竞争力", "研发", "产品矩阵"]
+      ]
+    },
+    {
+      "id": "catl_event_summary",
+      "query": "宁德时代最近那则关联交易公告，交易对象是谁？再概括这则公告的主要内容。",
+      "category": "event_plus_summary",
+      "expected_tools": ["event_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["宁德时代"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["香港瑞华投资有限公司", "香港瑞华"],
+        ["增资", "关联交易", "放弃优先认购权", "主要内容"]
+      ]
+    },
+    {
+      "id": "eve_event_summary",
+      "query": "亿纬锂能这次关联交易的交易对象是谁？再概括这则公告的主要内容。",
+      "category": "event_plus_summary",
+      "expected_tools": ["event_lookup", "finance_kb_search"],
+      "expected_min_steps": 2,
+      "expected_max_steps": 2,
+      "expected_companies": ["亿纬锂能"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": [],
+      "must_include_any_groups": [
+        ["思摩尔国际控股有限公司", "思摩尔国际"],
+        ["采购框架协议", "关联交易", "主要内容", "持续采购电芯", "资料未提供所需细节", "无法提供该公告的主要内容摘要"]
+      ]
+    },
+    {
+      "id": "byd_metric_calc_summary",
+      "query": "比亚迪 2025 年营业收入是多少？除以 12 算平均每月收入，再概括年报重点。",
+      "category": "metric_calc_summary",
+      "expected_tools": ["metric_lookup", "calc", "finance_kb_search"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "expected_companies": ["比亚迪"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": ["比亚迪"],
+      "must_include_any_groups": [
+        ["803964958000.00", "803,964,958,000.00"],
+        ["66997079833.333336", "66997079833.33"],
+        ["年报", "重点", "业务", "增长", "核心"]
+      ]
+    },
+    {
+      "id": "catl_metric_calc_summary",
+      "query": "宁德时代 2025 年营业收入是多少？除以 12 算平均每月收入，再概括年报重点。",
+      "category": "metric_calc_summary",
+      "expected_tools": ["metric_lookup", "calc", "finance_kb_search"],
+      "expected_min_steps": 3,
+      "expected_max_steps": 3,
+      "expected_companies": ["宁德时代"],
+      "expected_answerable": true,
+      "single_step_tool": "finance_kb_search",
+      "must_include_all": ["宁德时代"],
+      "must_include_any_groups": [
+        ["423701834", "423,701,834"],
+        ["35308486.166666664", "35308486.16", "35308486.17", "35308486166.666664", "35308486166.66"],
+        ["年报", "重点", "核心竞争力", "研发", "产品矩阵"]
+      ]
+    }
+  ]
+}

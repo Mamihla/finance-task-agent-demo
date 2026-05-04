@@ -1,0 +1,88 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "announcement_id": "AN202603091820421719",
+      "metric_name": "营业收入",
+      "expected_value": "423,701,834",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603091820421719",
+      "metric_name": "归母净利润",
+      "expected_value": "72,201,282",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603091820421719",
+      "metric_name": "扣非净利润",
+      "expected_value": "64,507,864",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603091820421719",
+      "metric_name": "经营活动现金流",
+      "expected_value": "133,219,982",
+      "expected_pages": [
+        11,
+        120,
+        201
+      ]
+    },
+    {
+      "announcement_id": "AN202603091820421719",
+      "metric_name": "资产负债率",
+      "expected_value": "61.94%",
+      "expected_pages": [
+        106,
+        212
+      ]
+    },
+    {
+      "announcement_id": "AN202603271820812475",
+      "metric_name": "营业收入",
+      "expected_value": "803,964,958,000.00",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603271820812475",
+      "metric_name": "归母净利润",
+      "expected_value": "32,619,022,000.00",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603271820812475",
+      "metric_name": "扣非净利润",
+      "expected_value": "29,445,703,000.00",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603271820812475",
+      "metric_name": "经营活动现金流",
+      "expected_value": "59,135,544,000.00",
+      "expected_pages": [
+        11
+      ]
+    },
+    {
+      "announcement_id": "AN202603271820812475",
+      "metric_name": "资产负债率",
+      "expected_value": "70.74%",
+      "expected_pages": [
+        116
+      ]
+    }
+  ]
+}

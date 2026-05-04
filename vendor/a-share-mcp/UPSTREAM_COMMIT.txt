@@ -1,0 +1,2 @@
+Repository: https://github.com/24mlight/a-share-mcp-is-just-i-need
+Vendored commit: 4a2d4b730e13a689782f0adef7e0446a4f3cf926

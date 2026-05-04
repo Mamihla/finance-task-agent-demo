@@ -1,0 +1,76 @@
+{
+  "version": "v1",
+  "built_for": "stage10_retrieval_ab",
+  "items": [
+    {
+      "id": "summary_1",
+      "query": "宁德时代2025年年报的重点是什么？",
+      "focus": "summary",
+      "expected_company": "宁德时代",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "summary_2",
+      "query": "阳光电源2025年年报主要披露了哪些内容？",
+      "focus": "summary",
+      "expected_company": "阳光电源",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "forecast_1",
+      "query": "通威股份2025年度业绩亏损的主要原因是什么？",
+      "focus": "forecast",
+      "expected_company": "通威股份",
+      "expected_announcement_keyword": "2025年年度业绩预告"
+    },
+    {
+      "id": "related_party_1",
+      "query": "宁德时代关于参股公司增资暨关联交易的主要内容是什么？",
+      "focus": "related_party",
+      "expected_company": "宁德时代",
+      "expected_announcement_keyword": "关于参股公司增资暨关联交易的公告"
+    },
+    {
+      "id": "related_party_2",
+      "query": "亿纬锂能关于签订采购框架协议暨关联交易的对象和主要内容是什么？",
+      "focus": "related_party",
+      "expected_company": "亿纬锂能",
+      "expected_announcement_keyword": "采购框架协议"
+    },
+    {
+      "id": "glossary_1",
+      "query": "宁德时代2025年年报里“本公司、公司、宁德时代”指什么？",
+      "focus": "glossary",
+      "expected_company": "宁德时代",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "glossary_2",
+      "query": "宁德时代2025年年报里“ESG”指什么？",
+      "focus": "glossary",
+      "expected_company": "宁德时代",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "table_metric_1",
+      "query": "比亚迪2025年年报里的扣非净利润是多少？",
+      "focus": "deep_table",
+      "expected_company": "比亚迪",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "table_metric_2",
+      "query": "亿纬锂能2025年年报里的扣非净利润是多少？",
+      "focus": "deep_table",
+      "expected_company": "亿纬锂能",
+      "expected_announcement_keyword": "2025年年度报告"
+    },
+    {
+      "id": "table_metric_3",
+      "query": "宁德时代2025年年报里的扣非净利润是多少？",
+      "focus": "deep_table",
+      "expected_company": "宁德时代",
+      "expected_announcement_keyword": "2025年年度报告"
+    }
+  ]
+}

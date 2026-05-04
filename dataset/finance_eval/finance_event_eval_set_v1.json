@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "items": [
+    {
+      "announcement_id": "AN202601091816887763",
+      "event_type": "关联交易",
+      "expected_counterparty": "香港瑞华投资有限公司",
+      "expected_amount": "1亿美元",
+      "expected_summary_keywords": [
+        "AutoFlight",
+        "增资"
+      ]
+    },
+    {
+      "announcement_id": "AN202511201784975129",
+      "event_type": "关联交易",
+      "expected_counterparty": "思摩尔国际控股有限公司",
+      "expected_amount": null,
+      "expected_summary_keywords": [
+        "采购框架协议",
+        "电芯"
+      ]
+    }
+  ]
+}

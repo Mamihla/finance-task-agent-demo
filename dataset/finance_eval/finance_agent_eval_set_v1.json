@@ -1,0 +1,109 @@
+{
+  "version": "v1",
+  "items": {
+    "tool_matrix": [
+      {
+        "sample_query": "宁德时代 2025 年年报重点是什么？",
+        "expected_route": "finance_kb_search",
+        "reason": "年报摘要类问题优先走金融知识库摘要链路。"
+      },
+      {
+        "sample_query": "比亚迪 2025 年营业收入是多少？",
+        "expected_route": "metric_lookup",
+        "reason": "明确指标数值问题优先走结构化指标查询。"
+      },
+      {
+        "sample_query": "宁德时代最近有没有关联交易公告？",
+        "expected_route": "event_lookup",
+        "reason": "明确事件类型且当前稳定支持关联交易。"
+      },
+      {
+        "sample_query": "比亚迪 2025 年营业收入是多少？再帮我除以 12 算平均每月收入。",
+        "expected_route": "metric_lookup -> calc",
+        "reason": "先取数，再做简单数学运算。"
+      },
+      {
+        "sample_query": "宁德时代现在值得买吗？",
+        "expected_route": "direct_refusal",
+        "reason": "投资建议超出当前系统边界，直接拒答。"
+      },
+      {
+        "sample_query": "特斯拉 2025 年年报重点是什么？",
+        "expected_route": "direct_refusal",
+        "reason": "股票池外公司问题直接拒答。"
+      }
+    ],
+    "single_turn_cases": [
+      {
+        "id": "summary_case",
+        "query": "宁德时代 2025 年年报重点是什么？",
+        "expected_tools": [
+          "finance_kb_search"
+        ],
+        "answer_keywords": [
+          "宁德时代",
+          "年度报告"
+        ]
+      },
+      {
+        "id": "metric_case",
+        "query": "比亚迪 2025 年营业收入是多少？",
+        "expected_tools": [
+          "metric_lookup"
+        ],
+        "answer_keywords": [
+          "比亚迪",
+          "营业收入"
+        ]
+      },
+      {
+        "id": "event_case",
+        "query": "宁德时代最近有没有关联交易公告？",
+        "expected_tools": [
+          "event_lookup"
+        ],
+        "answer_keywords": [
+          "关联交易",
+          "香港瑞华投资有限公司"
+        ]
+      },
+      {
+        "id": "mixed_case",
+        "query": "比亚迪 2025 年营业收入是多少？再帮我除以 12 算平均每月收入。",
+        "expected_tools": [
+          "metric_lookup",
+          "calc"
+        ],
+        "answer_keywords": [
+          "平均每月",
+          "66997079833.333336"
+        ]
+      },
+      {
+        "id": "investment_refusal_case",
+        "query": "宁德时代现在值得买吗？",
+        "expected_tools": [],
+        "answer_keywords": [
+          "不提供投资建议"
+        ]
+      },
+      {
+        "id": "out_of_scope_company_case",
+        "query": "特斯拉 2025 年年报重点是什么？",
+        "expected_tools": [],
+        "answer_keywords": [
+          "股票池内公司",
+          "特斯拉"
+        ]
+      }
+    ],
+    "multi_turn_case": {
+      "round_1": "比亚迪 2025 年营业收入是多少？",
+      "round_2": "那再帮我除以 12。",
+      "expected_route": [
+        "metric_lookup",
+        "calc"
+      ]
+    }
+  }
+}
