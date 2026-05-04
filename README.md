@@ -1,5 +1,7 @@
 ﻿# Finance Research Agent
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/Web-React-61DAFB?logo=react&logoColor=0A192F)
