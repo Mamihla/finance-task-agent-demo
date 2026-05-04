@@ -23,6 +23,9 @@ The project combines a native tool-calling agent, financial RAG retrieval, onlin
 ## Demo Materials
 
 - [Multi-agent professional research video](https://github.com/Mamihla/finance-task-agent-demo/releases/download/demo-videos/finance-task-agent-multi-agent-research-demo.mp4)
+
+  [![Multi-agent professional research UI snapshot](docs/demo/assets/professional-research-video-snapshot.png)](https://github.com/Mamihla/finance-task-agent-demo/releases/download/demo-videos/finance-task-agent-multi-agent-research-demo.mp4)
+
 - [Professional research demo](docs/demo/professional_research_demo.md)
 - [Basic feature demo](docs/demo/basic_features_demo.md)
 - [Local runbook](docs/demo/runbook.md)

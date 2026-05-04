@@ -23,6 +23,9 @@
 ## 演示材料
 
 - [多智能体专业研报演示视频](https://github.com/Mamihla/finance-task-agent-demo/releases/download/demo-videos/finance-task-agent-multi-agent-research-demo.mp4)
+
+  [![多智能体专业研报界面快照](docs/demo/assets/professional-research-video-snapshot.png)](https://github.com/Mamihla/finance-task-agent-demo/releases/download/demo-videos/finance-task-agent-multi-agent-research-demo.mp4)
+
 - [专业研报功能说明](docs/demo/professional_research_demo.md)
 - [基础功能说明](docs/demo/basic_features_demo.md)
 - [本地运行手册](docs/demo/runbook.md)
